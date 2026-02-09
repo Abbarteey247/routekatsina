@@ -1,0 +1,194 @@
+/* Reset default browser styles */
+html {
+    scroll-behavior: smooth;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header / Navbar */
+header {
+    background-color: #0a5c36;
+    color: #fff;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 22px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Search Section */
+#search {
+    background-color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#search h2 {
+    margin-bottom: 20px;
+}
+
+#routeForm {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+#routeForm input {
+    padding: 10px;
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#routeForm button {
+    padding: 10px 20px;
+    background-color: #0a5c36;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#routeForm button:hover {
+    background-color: #084d2d;
+}
+
+/* Popular Routes */
+#popular {
+    padding: 30px 20px;
+}
+
+#popular h2 {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#popularRoutes {
+    list-style: none;
+    max-width: 600px;
+    margin: auto;
+}
+
+#popularRoutes li {
+    background-color: #fff;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    background-color: #0a5c36;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+/* ---------- STEP 5: UI IMPROVEMENTS ---------- */
+
+/* Container utility */
+section {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Improve search form look */
+#routeForm input {
+    font-size: 14px;
+}
+
+#routeForm button {
+    font-size: 14px;
+}
+
+/* Route cards improvement */
+#popularRoutes li {
+    transition: transform 0.2s ease;
+}
+
+#popularRoutes li:hover {
+    transform: scale(1.02);
+}
+
+/* Better spacing on small screens */
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        margin-top: 10px;
+        justify-content: center;
+    }
+
+    #routeForm {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #routeForm input,
+    #routeForm button {
+        width: 100%;
+        max-width: 300px;
+        margin: auto;
+    }
+
+    #popularRoutes li {
+        font-size: 14px;
+    }
+}
+/* ---------- STEP 6: ABOUT SECTION ---------- */
+
+#about {
+    background-color: #ffffff;
+    padding: 30px 20px;
+    margin-top: 30px;
+    border-radius: 5px;
+}
+
+#about h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+#about p {
+    max-width: 700px;
+    margin: auto;
+    margin-bottom: 10px;
+    text-align: center;
+    font-size: 14px;
+}
